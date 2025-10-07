@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+nav button {
+    background-color: #5cb85c;
+    /* Yeşil tonu */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.app-section {
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    margin-top: 20px;
+}
+
+/* Bölümler arası geçiş için anahtar stiller */
+.hidden {
+    display: none;
+}
+
+.active {
+    display: block;
+}
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#cracked-output p {
+    /* Metnin kutuyu aşması durumunda kelimelerden kırmayı sağlar */
+    word-break: break-word;
+    /* Metnin, kelime sınırına bakılmaksızın kutu bittiği anda alt satıra geçmesini sağlar */
+    white-space: normal;
+
+    padding: 10px 0;
+    margin: 15px 0;
+}
+
+#cracked-output hr {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 20px 0;
+}
+
+/* Olası Düz Metin kısmını daha belirgin yapmak için */
+#cracked-output strong {
+    display: block;
+    /* Kalın yazıları ayrı bir satıra atar */
+    margin-top: 5px;
+}
+
+#encrypted-output,
+#decrypted-output,
+strong {
+    /* strong etiketi, crack kısmındaki metni tutuyor */
+    display: block;
+    /* Çıktıyı ayrı bir blok haline getirir */
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #e9ecef;
+    /* Hafif bir arka plan rengi */
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+
+    /* Uzun şifreli/şifresiz metinlerin kutudan taşmasını engeller */
+    word-break: break-all;
+    /* Boşluksuz metni bile kırmak için */
+    white-space: normal;
+    /* Tek satırda kalmayı engeller */
+}
