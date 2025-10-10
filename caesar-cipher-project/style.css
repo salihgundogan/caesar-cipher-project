@@ -14,7 +14,6 @@ header {
 
 nav button {
     background-color: #5cb85c;
-    /* Yeşil tonu */
     color: white;
     border: none;
     padding: 10px 20px;
@@ -39,7 +38,6 @@ main {
     margin-top: 20px;
 }
 
-/* Bölümler arası geçiş için anahtar stiller */
 .hidden {
     display: none;
 }
@@ -59,11 +57,8 @@ input[type="number"] {
 }
 
 #cracked-output p {
-    /* Metnin kutuyu aşması durumunda kelimelerden kırmayı sağlar */
     word-break: break-word;
-    /* Metnin, kelime sınırına bakılmaksızın kutu bittiği anda alt satıra geçmesini sağlar */
     white-space: normal;
-
     padding: 10px 0;
     margin: 15px 0;
 }
@@ -75,29 +70,21 @@ input[type="number"] {
     margin: 20px 0;
 }
 
-/* Olası Düz Metin kısmını daha belirgin yapmak için */
 #cracked-output strong {
     display: block;
-    /* Kalın yazıları ayrı bir satıra atar */
     margin-top: 5px;
 }
 
 #encrypted-output,
 #decrypted-output,
 strong {
-    /* strong etiketi, crack kısmındaki metni tutuyor */
     display: block;
-    /* Çıktıyı ayrı bir blok haline getirir */
     padding: 10px;
     margin-top: 5px;
     background-color: #e9ecef;
-    /* Hafif bir arka plan rengi */
     border: 1px solid #dee2e6;
     border-radius: 4px;
 
-    /* Uzun şifreli/şifresiz metinlerin kutudan taşmasını engeller */
     word-break: break-all;
-    /* Boşluksuz metni bile kırmak için */
     white-space: normal;
-    /* Tek satırda kalmayı engeller */
 }
